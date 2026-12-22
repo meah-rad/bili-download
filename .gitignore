@@ -1,0 +1,14 @@
+# 1. 复制 .env.example 为 .env，在 BILIBILI_UP_UIDS 中填一个或多个 UID。
+# 2. 启动：docker compose up -d --build
+# 3. 日志：docker compose logs -f bili
+# 4. 停止：docker compose down
+.env
+.venv/
+__pycache__/
+*.pyc
+rw/*
+state/*
+!rw/.gitkeep
+!state/.gitkeep
+
+

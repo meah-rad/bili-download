@@ -1,0 +1,10 @@
+# 填数字 UID 或 B 站个人空间链接。保存后常驻容器会自动读取。
+# 例：uploaders = ["946974", "https://space.bilibili.com/123456"]
+uploaders = []
+
+# 每日检查时间（24 小时制）
+timezone = "Asia/Shanghai"
+check_at = "03:00"
+
+# 新增订阅首次下载最近几条公开视频。设为 0 表示从下次更新开始。
+initial_count = 1
