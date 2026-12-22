@@ -6,7 +6,7 @@ Docker 常驻容器每天定时检查订阅 UP 主的新投稿，下载到本地
 
 1. 将 `.env.example` 复制成 `.env`，编辑 UID：
    ```dotenv
-   BILIBILI_UP_UIDS=你的UID,另一个UID
+   BILIBILI_UP_UIDS=UID,UID
    ```
    多个 UID 用英文逗号分隔。UID 可从 UP 主空间链接 `https://space.bilibili.com/数字UID` 获取。
 2. 启动容器：
@@ -49,3 +49,4 @@ docker compose run --rm bili once
 - [bili-sync](https://github.com/amtoaer/bili-sync)：较完整的 B 站同步器，支持 UP 主投稿订阅及 Docker，但项目文档的路线是使用用户凭据认证，不符合“尽量免登录”的首要偏好。
 
 默认匿名运行；可选 Cookie 仅用于访问 B 站接口，不会发送到视频 CDN。不会尝试绕过登录或破解验证码。
+仅作学习交流使用！
